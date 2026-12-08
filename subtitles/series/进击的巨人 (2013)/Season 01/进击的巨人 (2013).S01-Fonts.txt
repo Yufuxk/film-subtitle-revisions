@@ -3,5 +3,5 @@ EPSON 太明朝体Ｂ
 华文中宋
 Arphic PRoman-Mincho4 Ultra JIS
 方正粗雅宋_GBK
+Noto Serif CJK JP
 方正细倩_GBK
-A-OTF Shin Maru Go Pro R
