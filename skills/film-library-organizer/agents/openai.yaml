@@ -1,0 +1,4 @@
+interface:
+  display_name: "影片资源整理"
+  short_description: "整理电影、剧集和特典，按影视库习惯命名、归档、内封字幕和无损封装"
+  default_prompt: "使用 $film-library-organizer 整理这批影片资源，按我的影视库规范生成可核对的命名及处理计划。"
