@@ -579,11 +579,11 @@ Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【02 · 标题】
 Dialogue: 0,0:08:19.93,0:08:24.94,Title,,0,0,0,,{\blur5}偷袭
 Dialogue: 0,0:23:53.99,0:23:55.99,Title,,0,0,0,,{\blur5}兄与弟
 Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【03 · 画面字】
-Dialogue: 0,0:13:49.01,0:13:54.02,Sign-Inverse,,0,0,0,,{\fs50\c&HFFFFFF&\3c&H5B7329&\pos(1244.815,155.822)}现在可公开的情报
-Dialogue: 0,0:13:49.01,0:13:54.02,Sign-Inverse,,0,0,0,,{\blur5\pos(972,500)}帕拉迪岛奇袭作战
-Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,550)\c&H000000&\3c&HFFFFFF&\blur10}本次作战的最终目标是「夺回始祖」。
-Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,600)\c&H000000&\3c&HFFFFFF&\blur10}「始祖」的能力是最大威胁，但其发动条件尚不明朗，
-Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,650)\c&H000000&\3c&HFFFFFF&\blur10}需在「始祖」发动该能力之前对其予以压制。
+Dialogue: 0,0:13:49.01,0:13:54.02,Sign-Inverse,,0,0,0,,{\pos(1244.815,155.822)\fn华文中宋\fs37.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}现在可公开的情报
+Dialogue: 0,0:13:49.01,0:13:54.02,Sign-Inverse,,0,0,0,,{\pos(972,500)\fn华文中宋\fs34.5\fsp1.5\b1\1c&H262626&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&\fscx94}帕拉迪岛奇袭作战
+Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,550)\fn华文中宋\fs33\fsp1.5\b1\1c&H262626&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}本次作战的最终目标是「夺回始祖」。
+Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,600)\fn华文中宋\fs33\fsp1.5\b1\1c&H262626&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}「始祖」的能力是最大威胁，但其发动条件尚不明朗，
+Dialogue: 0,0:13:49.01,0:13:54.02,Sign,,0,0,0,,{\pos(972,650)\fn华文中宋\fs33\fsp1.5\b1\1c&H262626&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}需在「始祖」发动该能力之前对其予以压制。
 Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【04 · 片头】
 Dialogue: 0,0:06:50.18,0:06:50.95,OP-EN-Glow,OP.01,0,0,0,fx,{\q2\pos(1650,87)\org(5650,3037)\fs77\fsp4\1c&H87A7DB&\blur2.4\alpha&HE0&\fad(14,0)\t(62,135,\fscx112.3\fscy116.3\frz-0.1474\alpha&H99&)\t(135,199,\fscx113.7\fscy119.6\frz0.1223\alpha&H9E&)\t(199,269,\fscx108.8\fscy111.8\frz-0.0899\alpha&HAC&)\t(269,367,\fscx105.5\fscy107.4\frz0.0575\alpha&HC0&)\t(367,457,\fscx100\fscy100\frz0\alpha&HE0&)\t(469,542,\fscx104.4\fscy105.9\frz0.0531\alpha&HC6&)\t(542,606,\fscx104.9\fscy107.1\frz-0.044\alpha&HC8&)\t(606,765,\fscx100\fscy100\frz0\alpha&HE0&)}Rumbling
 Dialogue: 0,0:06:50.95,0:06:52.30,OP-EN-Glow,OP.01,0,0,0,fx,{\q2\pos(1650,87)\org(5650,3037)\fs77\fsp4\1c&H87A7DB&\blur2.4\alpha&HE0&\t(104,177,\fscx105.7\fscy107.5\frz-0.0678\alpha&HBF&)\t(177,241,\fscx106.3\fscy109\frz0.0563\alpha&HC2&)\t(241,400,\fscx100\fscy100\frz0\alpha&HE0&)\t(504,577,\fscx103.2\fscy104.2\frz-0.0383\alpha&HCD&)\t(577,641,\fscx103.6\fscy105.1\frz0.0318\alpha&HCF&)\t(641,800,\fscx100\fscy100\frz0\alpha&HE0&)\t(934,1007,\fscx127.4\fscy136.2\frz0.3276\alpha&H44&)\t(1007,1071,\fscx130.5\fscy143.6\frz-0.2719\alpha&H4F&)\t(1071,1141,\fscx119.5\fscy126.1\frz0.1998\alpha&H6C&)\t(1141,1239,\fscx112.2\fscy116.6\frz-0.1278\alpha&H99&)\t(1239,1342,\fscx100\fscy100\frz0\alpha&HE0&)}Rumbling

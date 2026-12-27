@@ -35,15 +35,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 1,0:00:00.00,0:00:00.00,Title,,0,0,0,,----------TITLE----------
 Dialogue: 0,0:04:03.97,0:04:08.93,Title,,0,0,0,,{\blur5\pos(965,582.381)}强袭
 Comment: 1,0:00:00.00,0:00:00.00,Screen,,0,0,0,,----------SCREEN----------
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\fs45\blur5\pos(732,286)}新立体机动装置
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,340)}帕拉迪岛势力所拥有的装置。
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,385)}能通过专用装备射出钩爪，
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,435)}通过瓦斯的压力使士兵
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,485)}身负近似飞行的机动力。
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,535)}除了凭借岛内技术无法制造的自动手枪
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,585)}还有士兵装备了特殊刀剑，
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,635)}也有士兵武装着炮弹一般的武器
-Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\blur5\pos(732,686)}能够顺利进行对人、对巨人作战
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,286)\fn华文中宋\fs34.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}新立体机动装置
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,340)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}帕拉迪岛势力所拥有的装置。
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,385)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}能通过专用装备射出钩爪，
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,435)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}通过瓦斯的压力使士兵
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,485)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}身负近似飞行的机动力。
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,535)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}除了凭借岛内技术无法制造的自动手枪
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,585)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}还有士兵装备了特殊刀剑，
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,635)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}也有士兵武装着炮弹一般的武器
+Dialogue: 1,0:13:37.00,0:13:42.01,Screen,,0,0,0,,{\pos(732,686)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}能够顺利进行对人、对巨人作战
 Comment: 0,0:00:00.00,0:00:00.00,Sub-CN,,0,0,0,,----------TEXT----------
 Dialogue: 0,0:00:01.05,0:00:02.92,Sub-CN,,0,0,0,,我要夺回始祖巨人!
 Dialogue: 1,0:00:01.05,0:00:02.92,Sub-JP,,0,0,0,,始祖を奪還する!
@@ -169,7 +169,7 @@ Dialogue: 0,0:07:06.52,0:07:08.15,Sub-CN,,0,0,0,,他还藏在某个地方
 Dialogue: 1,0:07:06.52,0:07:08.15,Sub-JP,,0,0,0,,どこかに潜んでるぞ
 Dialogue: 0,0:07:08.54,0:07:09.73,Sub-CN,,0,0,0,,你说什么?
 Dialogue: 1,0:07:08.54,0:07:09.73,Sub-JP,,0,0,0,,なんだって?
-Dialogue: 0,0:07:10.46,0:07:12.21,Sub-CN,,0,0,0,,波尔可 战锤要被…
+Dialogue: 0,0:07:10.46,0:07:12.21,Sub-CN,,0,0,0,,波尔柯 战锤要被…
 Dialogue: 1,0:07:10.46,0:07:12.21,Sub-JP,,0,0,0,,ポルコ 戦鎚が…
 Dialogue: 0,0:07:19.64,0:07:22.06,Sub-CN,,0,0,0,,跟亚妮一样的水晶体
 Dialogue: 1,0:07:19.64,0:07:22.06,Sub-JP,,0,0,0,,アニと同じ水晶体

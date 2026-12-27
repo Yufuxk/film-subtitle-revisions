@@ -149,15 +149,15 @@ Comment: 0,0:23:23.04,0:23:28.13,ED-Chi,,0,0,0,karaoke,{\k39}纵{\k39}使{\k39}�
 Comment: 0,0:23:28.28,0:23:34.18,ED-Chi,,0,0,0,karaoke,{\k42}所{\k42}谓{\k42}正{\k42}义{\k42} {\k42}其{\k42}实{\k42}就{\k42}是{\k42} {\k42}坚{\k42}信{\k42}自{\k42}我
 Dialogue: 0,0:02:58.03,0:03:03.03,Title,,0,0,0,,{\blur5}冰释
 Dialogue: 0,0:23:53.99,0:23:55.99,Title,,0,0,0,,{\blur5}晚霞
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\fs50\c&HFFFFFF&\3c&H00007A&\pos(275,98)}现在可公开的情报
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\fs45\blur5\bord1\pos(110,640)}对巨人步枪
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,695.156)}针对巨人所开发的大口径单发式步枪。
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,745)}在对帕拉迪岛的奇袭作战中首次
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,795)}投入实战，只要能命中后颈要害
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,845)}其威力就可置巨人于死地，
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,895)}但该步枪的实用性尚未明确。
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,945)}另外，因为步枪的体积、重量，以及射击后坐力
-Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\blur5\bord1\pos(110,995)}射击手需承受的负担很大。
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(275,98)\fn华文中宋\fs37.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}现在可公开的情报
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,640)\fn华文中宋\fs34.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}对巨人步枪
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,695.156)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}针对巨人所开发的大口径单发式步枪。
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,745)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}在对帕拉迪岛的奇袭作战中首次
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,795)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}投入实战，只要能命中后颈要害
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,845)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}其威力就可置巨人于死地，
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,895)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}但该步枪的实用性尚未明确。
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,945)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}另外，因为步枪的体积、重量，以及射击后坐力
+Dialogue: 0,0:11:57.94,0:12:02.95,Screen,,0,0,0,,{\pos(110,995)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}射击手需承受的负担很大。
 Dialogue: 0,0:00:25.95,0:00:27.62,Sub-CN,,0,0,0,,刚才是艾伦的声音
 Dialogue: 1,0:00:25.95,0:00:27.62,Sub-JP,,0,0,0,,今 エレンの声が
 Dialogue: 0,0:00:28.92,0:00:31.50,Sub-CN,,0,0,0,,我的名字是艾伦·耶格尔

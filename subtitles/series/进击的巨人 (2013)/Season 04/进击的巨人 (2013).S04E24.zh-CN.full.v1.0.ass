@@ -166,14 +166,14 @@ Comment: 0,0:23:23.04,0:23:28.13,ED-Chi,,0,0,0,karaoke,{\k39}纵{\k39}使{\k39}�
 Comment: 0,0:23:28.28,0:23:34.18,ED-Chi,,0,0,0,karaoke,{\k42}所{\k42}谓{\k42}正{\k42}义{\k42} {\k42}其{\k42}实{\k42}就{\k42}是{\k42} {\k42}坚{\k42}信{\k42}自{\k42}我
 Dialogue: 0,0:05:43.98,0:05:48.99,Title,,0,0,0,,{\blur5}矜持
 Dialogue: 0,0:23:53.99,0:23:55.99,Title,,0,0,0,,{\blur5}终末之夜
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\fs45\blur5\pos(40,80)\3c&H00007A&}现在可以公开的情报
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,130)\fs40\blur5\bord1}拉加哥村
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,175)\blur5\bord1}遭受巨人袭击而荒废的村子。
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,215)\blur5\bord1}调查兵团赶到时，村里已无人烟，
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,255)\blur5\bord1}只留下一只手脚极其萎缩而无法动弹的巨人。
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,295)\blur5\bord1}在歼灭所有的壁外巨人后，
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,335)\blur5\bord1}在该村出生的柯尼·史普林格的请求下，
-Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,375)\blur5\bord1}村子保持着无人状态并划分为「巨人监视区」残存至今。
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,80)\fn华文中宋\fs37.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}现在可以公开的情报
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,130)\fn华文中宋\fs34.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}拉加哥村
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,175)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}遭受巨人袭击而荒废的村子。
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,215)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}调查兵团赶到时，村里已无人烟，
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,255)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}只留下一只手脚极其萎缩而无法动弹的巨人。
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,295)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}在歼灭所有的壁外巨人后，
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,335)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}在该村出生的柯尼·史普林格的请求下，
+Dialogue: 0,0:12:13.96,0:12:18.96,Screen,,0,0,0,,{\pos(40,375)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}村子保持着无人状态并划分为「巨人监视区」残存至今。
 Dialogue: 0,0:00:04.12,0:00:06.05,Sub-CN,,0,0,0,,喂 发生什么了 欧利巴
 Dialogue: 1,0:00:04.12,0:00:06.05,Sub-JP,,0,0,0,,おい どうした オリヴァー
 Dialogue: 0,0:00:06.05,0:00:06.94,Sub-CN,,0,0,0,,振作点

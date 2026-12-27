@@ -250,7 +250,7 @@ Dialogue: 0,0:15:00.95,0:15:04.50,Dialog-ZH,,0,0,0,,无论如何都要继承尤�
 Dialogue: 0,0:15:00.95,0:15:04.50,Dialog-JA,,0,0,0,,{\pos(960,1060)}なんとしてでもユミルの力を引き継ぐのだ
 Dialogue: 0,0:15:05.12,0:15:08.20,Dialog-ZH,,0,0,0,,把尤弥尔的身体全部吃光
 Dialogue: 0,0:15:05.12,0:15:08.20,Dialog-JA,,0,0,0,,{\pos(960,1060)}ユミルの体を全て食い尽くせ
-Dialogue: 0,0:15:09.05,0:15:12.84,Dialog-ZH,,0,0,0,,玛利亚 罗赛 希娜
+Dialogue: 0,0:15:09.05,0:15:12.84,Dialog-ZH,,0,0,0,,玛利亚 罗塞 希娜
 Dialogue: 0,0:15:09.05,0:15:12.84,Dialog-JA,,0,0,0,,{\pos(960,1060)}マリア ローゼ シーナ
 Dialogue: 0,0:15:19.54,0:15:20.78,Dialog-ZH,,0,0,0,,女儿们啊
 Dialogue: 0,0:15:19.54,0:15:20.78,Dialog-JA,,0,0,0,,{\pos(960,1060)}娘たちよ
@@ -416,7 +416,7 @@ Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【02 · 标题】
 Dialogue: 0,0:07:02.94,0:07:07.94,Title,,0,0,0,,{\blur5}来自两千年前的你
 Dialogue: 0,0:23:53.99,0:23:55.99,Title,,0,0,0,,{\blur5}冰释
 Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【03 · 画面字】
-Dialogue: 0,0:19:09.91,0:19:14.92,Sign,,0,0,0,,{\pos(1070,921)}根据传说、始祖尤弥尔通过与某物接触\N获得了巨人之力。并且、那份力量通过\N会流淌着相同的血液艾尔迪亚的人代代传承。\N但一切的开端、那个物体的真面目仍未见分晓。\N到底是寄生在人身上的病菌，还是控制人类的\N其他生物呢。抑或是同情尤弥尔而\N赐予她力量的神。
+Dialogue: 0,0:19:09.91,0:19:14.92,Sign,,0,0,0,,{\pos(1070,921)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&\fscy111}根据传说、始祖尤弥尔通过与某物接触\N获得了巨人之力。并且、那份力量通过\N会流淌着相同的血液艾尔迪亚的人代代传承。\N但一切的开端、那个物体的真面目仍未见分晓。\N到底是寄生在人身上的病菌，还是控制人类的\N其他生物呢。抑或是同情尤弥尔而\N赐予她力量的神。
 Comment: 0,0:00:00.00,0:00:00.00,Default,Astra,0,0,0,,【04 · 片头】
 Dialogue: 0,0:05:33.14,0:05:33.91,OP-EN-Glow,OP.01,0,0,0,fx,{\q2\pos(1650,87)\org(5650,3037)\fs77\fsp4\1c&H87A7DB&\blur2.4\alpha&HE0&\fad(14,0)\t(62,135,\fscx112.3\fscy116.3\frz-0.1474\alpha&H99&)\t(135,199,\fscx113.7\fscy119.6\frz0.1223\alpha&H9E&)\t(199,269,\fscx108.8\fscy111.8\frz-0.0899\alpha&HAC&)\t(269,367,\fscx105.5\fscy107.4\frz0.0575\alpha&HC0&)\t(367,457,\fscx100\fscy100\frz0\alpha&HE0&)\t(469,542,\fscx104.4\fscy105.9\frz0.0531\alpha&HC6&)\t(542,606,\fscx104.9\fscy107.1\frz-0.044\alpha&HC8&)\t(606,765,\fscx100\fscy100\frz0\alpha&HE0&)}Rumbling
 Dialogue: 0,0:05:33.91,0:05:35.26,OP-EN-Glow,OP.01,0,0,0,fx,{\q2\pos(1650,87)\org(5650,3037)\fs77\fsp4\1c&H87A7DB&\blur2.4\alpha&HE0&\t(104,177,\fscx105.7\fscy107.5\frz-0.0678\alpha&HBF&)\t(177,241,\fscx106.3\fscy109\frz0.0563\alpha&HC2&)\t(241,400,\fscx100\fscy100\frz0\alpha&HE0&)\t(504,577,\fscx103.2\fscy104.2\frz-0.0383\alpha&HCD&)\t(577,641,\fscx103.6\fscy105.1\frz0.0318\alpha&HCF&)\t(641,800,\fscx100\fscy100\frz0\alpha&HE0&)\t(934,1007,\fscx127.4\fscy136.2\frz0.3276\alpha&H44&)\t(1007,1071,\fscx130.5\fscy143.6\frz-0.2719\alpha&H4F&)\t(1071,1141,\fscx119.5\fscy126.1\frz0.1998\alpha&H6C&)\t(1141,1239,\fscx112.2\fscy116.6\frz-0.1278\alpha&H99&)\t(1239,1342,\fscx100\fscy100\frz0\alpha&HE0&)}Rumbling

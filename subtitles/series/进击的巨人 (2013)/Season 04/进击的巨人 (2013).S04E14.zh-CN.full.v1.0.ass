@@ -35,12 +35,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 1,0:00:00.00,0:00:00.00,Title,,0,0,0,,----------TITLE----------
 Dialogue: 0,0:02:10.00,0:02:14.98,Title,,0,0,0,,{\blur5}残暴
 Comment: 1,0:00:00.00,0:00:00.00,Screen,,0,0,0,,----------SCREEN----------
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\fs45\blur5\pos(116,286)}混入脊髓液的红酒
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\blur5\pos(116,339)}掺杂了「惊异之子」吉克·耶格尔脊髓液的马莱产红酒。
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\blur5\pos(116,387)}经饮用此酒而摄取了脊髓液的尤弥尔子民，
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\blur5\pos(116,437)}会因吉克的「吼叫」而化身「无垢巨人」。
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\blur5\pos(116,488)}化身后的巨人会听从他的命令。
-Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\blur5\pos(116,534)}此为侵略他国作战中使用的既廉价又有效的压制方法。
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,286)\fn华文中宋\fs34.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}混入脊髓液的红酒
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,339)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}掺杂了「惊异之子」吉克·耶格尔脊髓液的马莱产红酒。
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,387)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}经饮用此酒而摄取了脊髓液的尤弥尔子民，
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,437)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}会因吉克的「吼叫」而化身「无垢巨人」。
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,488)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}化身后的巨人会听从他的命令。
+Dialogue: 1,0:10:56.96,0:11:01.97,Screen,,0,0,0,,{\pos(116,534)\fn华文中宋\fs31.5\fsp1.5\b0\1c&HFFFFFF&\1a&H14&\blur0\be0\bord0\xshad0\yshad1.5\4c&H242424&\4a&H50&}此为侵略他国作战中使用的既廉价又有效的压制方法。
 Comment: 0,0:00:00.00,0:00:00.00,Sub-CN,,0,0,0,,----------TEXT----------
 Dialogue: 0,0:00:01.73,0:00:05.19,Sub-CN,,0,0,0,,为什么 要保护我?
 Dialogue: 1,0:00:01.73,0:00:05.19,Sub-JP,,0,0,0,,なんで 私を守ったの?
